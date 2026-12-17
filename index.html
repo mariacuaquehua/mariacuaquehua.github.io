@@ -17,6 +17,67 @@ h1,h2,h3{font-family:'IBM Plex Serif',Georgia,serif;margin:0}
 .card:hover{background:#203564;transform:translateY(-2px)}
 .pill{background:#16224A;border-radius:999px;padding:5px 14px;font-size:13px;color:#B9C7E8;display:inline-block}
 .pill-ai{background:#1E3A41;color:#8FC1EE}
+html{scroll-padding-top:80px}
+img{max-width:100%}
+
+/* ---------- Responsive: tablet ---------- */
+@media (max-width:1024px){
+  #stack [style*="grid-template-columns"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media (max-width:900px){
+  #product [style*="grid-template-columns"],
+  #stack [style*="grid-template-columns"],
+  #certs [style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #hero{padding-top:110px!important;padding-bottom:80px!important;gap:48px!important}
+}
+
+/* ---------- Responsive: phone ---------- */
+@media (max-width:640px){
+  html{scroll-padding-top:110px}
+  /* Nav: name on top, links in one scrollable row */
+  nav{padding:12px 20px!important;gap:10px!important}
+  nav > a{font-size:16px!important}
+  nav > div{margin-left:0!important;width:100%;flex-wrap:nowrap!important;overflow-x:auto;gap:18px!important;font-size:13px!important;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav > div::-webkit-scrollbar{display:none}
+  nav > div a{white-space:nowrap;flex:0 0 auto}
+  nav > div a[href="#contact"]{padding:7px 16px!important}
+
+  /* Section spacing */
+  section{padding-left:20px!important;padding-right:20px!important}
+  #hero{padding-top:56px!important;padding-bottom:64px!important;gap:40px!important}
+  #journey,#work,#product,#stack,#certs{padding-top:64px!important;padding-bottom:64px!important}
+  #about{padding-bottom:64px!important}
+  #bring{padding-bottom:40px!important;gap:20px!important}
+  #agile{padding-top:56px!important;padding-bottom:56px!important}
+  #contact{padding-top:72px!important;padding-bottom:64px!important}
+  footer{padding:24px 20px!important}
+
+  /* Type */
+  h1{font-size:32px!important;line-height:1.2!important;margin-bottom:24px!important}
+  h2{font-size:26px!important}
+  h3{font-size:22px!important}
+  #hero p{font-size:17px!important}
+  [style*="text-align:justify"]{text-align:left!important}
+  #about p,#bring p{font-size:16px!important}
+
+  /* Hero stats and buttons */
+  #hero [style*="font-size:30px"]{font-size:24px!important}
+  #hero [style*="gap:20px"]{gap:14px!important}
+  #hero .btn-primary,#hero .btn-outline,#contact a{flex:1 1 auto;text-align:center;padding:14px 22px!important}
+  #hero img{width:100%!important;max-width:300px;height:auto!important;flex-basis:auto!important;aspect-ratio:300/380}
+
+  /* Cards and grids */
+  .card{padding:24px!important}
+  #journey .card{margin:0 0 14px 0!important;flex-basis:100%!important}
+  #work [style*="padding:22px 24px"]{padding:18px!important}
+  #product [style*="grid-template-columns"],
+  #stack [style*="grid-template-columns"],
+  #certs [style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr)!important}
+  #product [style*="grid-template-columns"] > div{padding:22px!important}
+  #certs [style*="grid-template-columns"] > div{padding:22px!important}
+  #work h2,#journey p,#product p,#certs h2,#stack p{margin-bottom:32px!important}
+  #agile span{font-size:13px!important;padding:6px 14px!important}
+}
 </style>
 </head>
 <body>
